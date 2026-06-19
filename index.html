@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naming Ceremony Invitation</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;800&family=Great+Vibes&family=Marcellus&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="page-wrapper">
+        <div class="corner-ornament top-left"></div>
+        <div class="corner-ornament top-right"></div>
+        <div class="corner-ornament bottom-left"></div>
+        <div class="corner-ornament bottom-right"></div>
+
+        <div class="petals-container">
+            <div class="petal"></div>
+            <div class="petal"></div>
+            <div class="petal"></div>
+            <div class="petal"></div>
+            <div class="petal"></div>
+        </div>
+
+        <!-- Personalized Invitation Modal Layer -->
+        <div id="revealModal">
+            <div class="modal-card" id="modalCard">
+                <div class="modal-inner-border">
+                    <div class="modal-decoration-top">✦ ⚜ ✦</div>
+                    <div class="modal-divider-decoration">
+                        <span class="left-line"></span>
+                        <span class="center-diamond"></span>
+                        <span class="right-line"></span>
+                    </div>
+                    <h2>NAMING CEREMONY<br><span style="font-size: 13px; color: #ffba54; letter-spacing: 2px;">Invitation Reveal</span></h2>
+                    
+                    <p class="modal-instruction">Please enter your name below to unlock your personalized digital invitation.</p>
+                    
+                    <div class="input-container">
+                        <input type="text" id="nameInput" placeholder="Enter Your Name Here..." required autocomplete="off">
+                    </div>
+                    <button class="btn-gold-submit" onclick="processInvitationReveal()">Submit & Reveal Invitation</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="invitation-container">
+            
+            <div class="sacred-emblem-zone">
+                <div class="divine-grace-text">BY THE DIVINE GRACE OF</div>
+                <div class="deity-name">SRI LAKSHMI VENKATESHWARA SWAMY</div>
+            </div>
+
+            <h1 class="main-ceremony-title">Naming Ceremony</h1>
+
+            <div class="guest-salutation">
+                <div class="salutation-dear">✦ DEAR ✦</div>
+                <div class="salutation-name"><span id="guestDisplaySlot">GUEST</span></div>
+            </div>
+
+            <p class="invitation-message">
+                With immense joy and gratitude, we warmly invite you and your family to the sacred Naming Ceremony of our beloved son.
+            </p>
+
+            <div class="info-grid-container">
+                <div class="info-card">
+                    <div class="info-icon">📅</div>
+                    <div class="info-label">DATE</div>
+                    <div class="info-value">27 MAY 2026</div>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">⏰</div>
+                    <div class="info-label">TIME</div>
+                    <div class="info-value">11:30 AM</div>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">📍</div>
+                    <div class="info-label">VENUE</div>
+                    <div class="info-value">CHENDUR,<br>TURUVEKERE TALUK</div>
+                </div>
+            </div>
+
+            <p class="blessing-note">
+                Your presence and blessings will make this memorable occasion even more special.
+            </p>
+
+            <div class="hosts-section">
+                <div class="with-love-tag">With Love & Regards</div>
+                <div class="hosts-names">BINDU K.S & DEVARAJ C.B</div>
+            </div>
+
+            <div class="action-buttons-hub">
+                <!-- UPDATED WITH EXACT LATITUDE & LONGITUDE COORDINATES FOR HIGHEST ACCURACY -->
+                <a href="https://www.google.com/maps/search/?api=1&query=13.1765857,76.7408504" target="_blank" class="premium-btn btn-maroon-directions">
+                    <span class="btn-icon">📍</span>
+                    <div class="btn-text-wrapper">
+                        <span class="btn-main-txt">GET DIRECTIONS</span>
+                        <span class="btn-sub-txt">Navigate to Venue</span>
+                    </div>
+                </a>
+
+                <button class="premium-btn btn-green-share" onclick="triggerShareAction()">
+                    <span class="btn-icon">📤</span>
+                    <div class="btn-text-wrapper">
+                        <span class="btn-main-txt">SHARE INVITATION</span>
+                        <span class="btn-sub-txt">Invite your Loved Ones</span>
+                    </div>
+                </button>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
